@@ -1,0 +1,32 @@
+[
+  {
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-1.svg",
+    "title": "Best prices & offers",
+    "description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form"
+  },
+  {
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-2.svg",
+    "title": "Wide assortment",
+    "description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form"
+  },
+  {
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-3.svg",
+    "title": "Free Delivery",
+    "description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form"
+  },
+  {
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-4.svg",
+    "title": "Easy Returns",
+    "description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form"
+  },
+  {
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/category-10.svg",
+    "title": "100% Satisfaction",
+    "description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form"
+  },
+  {
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-2.svg",
+    "title": "Great Daily Deal",
+    "description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form"
+  }
+]
