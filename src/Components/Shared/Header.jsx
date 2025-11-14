@@ -5,7 +5,7 @@ import { IoPersonAddOutline } from "react-icons/io5";
 import { CgMenuGridR } from "react-icons/cg";
 import { RiArrowDropDownLine } from "react-icons/ri";
 import { FaHeadphones } from "react-icons/fa";
-import { Link, Links } from "react-router";
+import { Link, Links, NavLink } from "react-router";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -82,16 +82,16 @@ const Header = () => {
         </div>
 
         <div className="navbar-center">
-          <ul className="menu menu-horizontal px-1 text-lg gap-8 font-semibold">
-            <li>Deals</li>
-            <li>Home</li>
-            <Link to="/About">About</Link>
-            <li>Shop</li>
-            <li>Vendors</li>
-            <li>Mega Menu</li>
-            <li>Blog</li>
-            <li>Pages</li>
-            <Link to="/Contact">Contact</Link>
+          <ul className="menu menu-horizontal px-1 text-lg gap-3 font-semibold">
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/Deal">Deals</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/">Home</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/About">About</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/Shop">Shop</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/Vendors">Vendors</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/MegaMenu">Mega menu</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/Pages">Pages</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="/Blog">Blog</NavLink></li>
+            <li><NavLink className={({isActive})=> isActive ? `text-green-500 scale-110`:``} to="Contact">Contact</NavLink></li>
           </ul>
         </div>
 
@@ -107,15 +107,15 @@ const Header = () => {
       {menuOpen && (
         <div className="lg:hidden bg-white shadow-md border-t py-4">
           <ul className="flex flex-col items-center gap-3 font-semibold text-gray-700">
-            <li>Deals</li>
-            <li>Home</li>
-            <Link to="/About">About</Link>
-            <li>Shop</li>
-            <li>Vendors</li>
-            <li>Mega Menu</li>
-            <li>Blog</li>
-            <li>Pages</li>
-             <Link to="/Contact">Contact</Link>
+             <li><NavLink to="/Deals">Deals</NavLink></li>
+            <li><NavLink to="/">Home</NavLink></li>
+            <li><NavLink to="/About">About</NavLink></li>
+            <li><NavLink to="/About">Shop</NavLink></li>
+            <li><NavLink to="/About">Vendors</NavLink></li>
+            <li><NavLink to="/About">Mega menu</NavLink></li>
+            <li><NavLink to="/About">Pages</NavLink></li>
+            <li><NavLink to="/About">Blog</NavLink></li>
+            <li><NavLink to="Contact">Contact</NavLink></li>
           </ul>
         </div>
       )}

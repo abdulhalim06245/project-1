@@ -12,7 +12,7 @@ const Provide = () => {
   return (
     <div className="bg-base-100 py-10">
       <h2 className="text-4xl font-semibold text-center text-gray-700 mb-8">What We Provide</h2>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 space-y-5 px-4 lg:px-24 md:px-10">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6  space-y-5 px-4 lg:px-24 md:px-10">
         {provide.map((item, index) => (
           <div
             key={index}

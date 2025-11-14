@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Nestle orginal coffee mate coffee creamer",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-1.jpg",
+    "rating": 4.5,
+    "oldPrice": 400,
+    "nPrice": 320
+  },
+  {
+    "id": 2,
+    "title": "Organic cage-free grade-A Largebrown eggs",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-10.jpg",
+    "rating": 4,
+    "oldPrice": 180,
+    "nPrice": 150
+  },
+  {
+    "id": 3,
+    "title": "Organic frozzen triple berry brand",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-11.jpg",
+    "rating": 4.8,
+    "oldPrice": 250,
+    "nPrice": 210
+  },
+  {
+    "id": 4,
+    "title": "Oroweat country buttermilk bread",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-12.jpg",
+    "rating": 4.3,
+    "oldPrice": 150,
+    "nPrice": 120
+  },
+  {
+    "id": 5,
+    "title": "Oroweat country buttermilk bread",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-2.jpg",
+    "rating": 4.7,
+    "oldPrice": 500,
+    "nPrice": 420
+  },
+  {
+    "id": 6,
+    "title": "Organic frozzen triple berry brand",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-3.jpg",
+    "rating": 4.6,
+    "oldPrice": 550,
+    "nPrice": 480
+  },
+  {
+    "id": 7,
+    "title": "Organic cage-free grade-A Largebrown eggs",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-4.jpg",
+    "rating": 4.4,
+    "oldPrice": 200,
+    "nPrice": 165
+  },
+  {
+    "id": 8,
+    "title": "Nestle orginal coffee mate coffee creamer",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-5.jpg",
+    "rating": 4.9,
+    "oldPrice": 220,
+    "nPrice": 185
+  },
+  {
+    "id": 9,
+    "title": "Nestle orginal coffee mate coffee creamer",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-6.jpg",
+    "rating": 4.8,
+    "oldPrice": 900,
+    "nPrice": 750
+  },
+  {
+    "id": 10,
+    "title": "Organic cage-free grade-A Largebrown eggs",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-7.jpg",
+    "rating": 4.5,
+    "oldPrice": 350,
+    "nPrice": 290
+  },
+  {
+    "id": 11,
+    "title": "Oroweat country buttermilk bread",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-8.jpg",
+    "rating": 4.6,
+    "oldPrice": 320,
+    "nPrice": 280
+  },
+  {
+    "id": 12,
+    "title": "Organic cage-free grade-A Largebrown eggs",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/thumbnail-9.jpg",
+    "rating": 4.3,
+    "oldPrice": 180,
+    "nPrice": 150
+  }
+]

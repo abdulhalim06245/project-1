@@ -1,0 +1,86 @@
+[
+    {
+        "title": "Vegetables",
+        "items": "72 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-13.png",
+        "bg": "#FCEAEA"
+    },
+    {
+        "title": "Strawberry",
+        "items": "36 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-11.png",
+        "bg": "#EFFFF4"
+    },
+    {
+        "title": "Black Plum",
+        "items": "123 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-9.png",
+        "bg": "#FFF3EB"
+    },
+    {
+        "title": "Custard Apple",
+        "items": "34 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-3.png",
+        "bg": "#FEFCE5"
+    },
+    {
+        "title": "Coffee & Tea",
+        "items": "89 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-12.png",
+        "bg": "#FFF1ED"
+    },
+    {
+        "title": "Headphone",
+        "items": "87 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-1.png",
+        "bg": "#E8FFF3"
+    },
+    {
+        "title": "Cake & Milk",
+        "items": "26 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-2.png",
+        "bg": "#FFF8E5"
+    },
+    {
+        "title": "Organic Kiwi",
+        "items": "28 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-4.png",
+        "bg": "#F0FFF2"
+    },
+    {
+        "title": "Peach",
+        "items": "14 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-10.png",
+        "bg": "#EFFFF4"
+    },
+    {
+        "title": "Red Apple",
+        "items": "54 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-15.png",
+        "bg": "#FFECEB"
+    },
+    {
+        "title": "Orange",
+        "items": "47 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-14.png",
+        "bg": "#FEF9E7"
+    },
+    {
+        "title": "Fresh Fish",
+        "items": "39 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-1.png",
+        "bg": "#E8F8F5"
+    },
+    {
+        "title": "Snacks",
+        "items": "62 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-10.png",
+        "bg": "#FDEDEC"
+    },
+    {
+        "title": "Fresh Meat",
+        "items": "51 items",
+        "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-4.png",
+        "bg": "#F4F6F6"
+    }
+]

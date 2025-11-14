@@ -2,7 +2,8 @@ import React from 'react';
 import First from './ContactComponents/First';
 import Second from './ContactComponents/Second';
 import Form from './ContactComponents/Form';
-import Last from './ContactComponents/last';
+import LastPart from '../About/AboutComponents/LastPart';
+
 
 const Contact = () => {
     return (
@@ -11,7 +12,7 @@ const Contact = () => {
                 <First></First>
                 <Second></Second>
                 <Form></Form>
-                <Last></Last>
+                <LastPart></LastPart>
             </div>
         </div>
     );

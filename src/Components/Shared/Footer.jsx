@@ -19,7 +19,7 @@ const Footer = () => {
                         <img src="https://nest-frontend-v6.vercel.app/assets/imgs/theme/logo.svg" alt="" />
                         <p>Awesome grocery store website template</p>
                         <div className='flex items-center gap-1'>
-                            <FaMapMarkerAlt />
+                            <FaMapMarkerAlt className='text-2xl' />
                             <p>Address: 5171 W Campbell Ave undefined Kent, Utah 53127 United States</p>
                         </div>
                         <div className='flex items-center gap-1'>

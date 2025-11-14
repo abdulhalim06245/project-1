@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "tag": "Hot",
+    "category": "Snack",
+    "title": "Seeds of Change Organic Quinoa, Brown, & Red Rice",
+    "brand": "NestFood",
+    "rating": 4.0,
+    "oldPrice": 32.8,
+    "price": 28.85,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-1-1.jpg"
+  },
+  {
+    "id": 2,
+    "tag": "Sale",
+    "category": "Hodo Foods",
+    "title": "All Natural Italian-Style Chicken Meatballs",
+    "brand": "Stouffer",
+    "rating": 3.5,
+    "oldPrice": 55.8,
+    "price": 52.85,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-2-1.jpg"
+  },
+  {
+    "id": 3,
+    "tag": "New",
+    "category": "Snack",
+    "title": "Angie's Boomchickapop Sweet & Salty Kettle Corn",
+    "brand": "StarKist",
+    "rating": 4.0,
+    "oldPrice": 52.8,
+    "price": 48.85,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-3-1.jpg"
+  },
+  {
+    "id": 4,
+    "tag": "",
+    "category": "Vegetables",
+    "title": "Foster Farms Takeout Crispy Classic Buffalo Wings",
+    "brand": "NestFood",
+    "rating": 4.0,
+    "oldPrice": 19.8,
+    "price": 17.85,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-4-1.jpg"
+  },
+  {
+    "id": 5,
+    "tag": "-14%",
+    "category": "Pet Foods",
+    "title": "Blue Diamond Almonds Lightly Salted Vegetables",
+    "brand": "NestFood",
+    "rating": 4.0,
+    "oldPrice": 25.8,
+    "price": 23.85,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-5-1.jpg"
+  },
+  {
+    "id": 6,
+    "tag": "Hot",
+    "category": "Snack",
+    "title": "Organic Dried Mango Slices",
+    "brand": "NatureFoods",
+    "rating": 4.5,
+    "oldPrice": 18.0,
+    "price": 15.5,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-6-1.jpg"
+  },
+  {
+    "id": 7,
+    "tag": "New",
+    "category": "Snack",
+    "title": "Salted Pistachio Kernels Premium",
+    "brand": "GreenRoot",
+    "rating": 4.7,
+    "oldPrice": 30.0,
+    "price": 26.5,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-7-1.jpg"
+  },
+  {
+    "id": 8,
+    "tag": "",
+    "category": "Vegetables",
+    "title": "Organic Baby Spinach Fresh Pack",
+    "brand": "FarmFresh",
+    "rating": 4.4,
+    "oldPrice": 12.0,
+    "price": 10.2,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-8-1.jpg"
+  },
+  {
+    "id": 9,
+    "tag": "Hot",
+    "category": "Snack",
+    "title": "Crunchy Roasted Peanuts Family Pack",
+    "brand": "NutKing",
+    "rating": 4.3,
+    "oldPrice": 22.0,
+    "price": 18.99,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-9-1.jpg"
+  },
+  {
+    "id": 10,
+    "tag": "Sale",
+    "category": "Hodo Foods",
+    "title": "Organic Tofu Protein Pack",
+    "brand": "Hodo",
+    "rating": 4.2,
+    "oldPrice": 16.0,
+    "price": 13.5,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-10-1.jpg"
+  },
+  {
+    "id": 11,
+    "tag": "New",
+    "category": "Vegetables",
+    "title": "Fresh Red Apples Sweet & Crisp",
+    "brand": "FarmFresh",
+    "rating": 4.6,
+    "oldPrice": 15.0,
+    "price": 12.5,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-11-1.jpg"
+  },
+  {
+    "id": 12,
+    "tag": "",
+    "category": "Hodo Foods",
+    "title": "Cold Pressed Orange Juice Pure",
+    "brand": "JuiceCo",
+    "rating": 4.3,
+    "oldPrice": 8.5,
+    "price": 6.99,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-12-1.jpg"
+  },
+  {
+    "id": 13,
+    "tag": "-10%",
+    "category": "Snack",
+    "title": "Whole Wheat Bread Healthy Choice",
+    "brand": "NatureBake",
+    "rating": 4.2,
+    "oldPrice": 5.0,
+    "price": 4.5,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-13-1.jpg"
+  },
+  {
+    "id": 14,
+    "tag": "Hot",
+    "category": "Dairy",
+    "title": "Organic Whole Milk Fresh Pack",
+    "brand": "DairyFarm",
+    "rating": 4.8,
+    "oldPrice": 6.5,
+    "price": 5.8,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-14-1.jpg"
+  },
+  {
+    "id": 15,
+    "tag": "",
+    "category": "Bakery",
+    "title": "Croissant Butter Flaky Classic",
+    "brand": "BakeHouse",
+    "rating": 4.4,
+    "oldPrice": 3.2,
+    "price": 2.8,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-15-1.jpg"
+  },
+  {
+    "id": 16,
+    "tag": "Sale",
+    "category": "Vegetables",
+    "title": "Frozen Mixed Vegetables Family Pack",
+    "brand": "CoolFresh",
+    "rating": 4.1,
+    "oldPrice": 9.0,
+    "price": 7.5,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-16-1.jpg"
+  },
+  {
+    "id": 17,
+    "tag": "New",
+    "category": "Snack",
+    "title": "Cheddar Cheese Crackers Kids Favorite",
+    "brand": "SnackBox",
+    "rating": 4.5,
+    "oldPrice": 4.2,
+    "price": 3.8,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-4-1.jpg"
+  },
+  {
+    "id": 18,
+    "tag": "Hot",
+    "category": "Snack",
+    "title": "Fresh Chicken Breast Boneless Skinless",
+    "brand": "MeatLand",
+    "rating": 4.7,
+    "oldPrice": 12.0,
+    "price": 10.5,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-7-1.jpg"
+  },
+  {
+    "id": 19,
+    "tag": "",
+    "category": "Pet Foods",
+    "title": "Atlantic Salmon Fillets Fresh",
+    "brand": "SeaFarm",
+    "rating": 4.6,
+    "oldPrice": 18.0,
+    "price": 16.2,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-8-1.jpg"
+  },
+  {
+    "id": 20,
+    "tag": "New",
+    "category": "Snack",
+    "title": "Chocolate Cake Slice Rich & Moist",
+    "brand": "SweetBite",
+    "rating": 4.8,
+    "oldPrice": 7.5,
+    "price": 6.9,
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/product-14-1.jpg"
+  }
+]
